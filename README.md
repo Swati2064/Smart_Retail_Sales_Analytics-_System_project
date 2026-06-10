@@ -131,8 +131,4 @@ Aspiring Data Analyst | Machine Learning Enthusiast | Python Developer
 
 
 
-* Performed comprehensive retail sales data analysis using Python, Pandas, and Seaborn.
-* Identified sales trends, top-performing products, and customer purchasing patterns.
-* Created insightful visualizations to support business decision-making.
-* Generated actionable recommendations to improve revenue and operational efficiency.
-* Developed a scalable analytics workflow for retail performance monitoring.
+
